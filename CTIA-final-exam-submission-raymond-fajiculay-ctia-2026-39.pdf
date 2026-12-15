@@ -1,0 +1,400 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 6947 >>
+stream
+0.055 0.165 0.235 rg 0.055 0.165 0.235 RG
+56 729.89 483.28 56 re f
+BT /F2 20 Tf 1 1 1 rg 1 0 0 1 72 758.89 Tm (Incident report) Tj ET
+BT /F1 9 Tf 0.66 0.80 0.93 rg 1 0 0 1 72 742.89 Tm (CTIA final examination - an unaided incident investigation over six months) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 707.89 Tm (Submission details) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 702.89 m 539.28 702.89 l S
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 678.89 Tm (Name) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 678.89 Tm (Raymond Fajiculay) Tj ET
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 662.89 Tm (Batch number) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 662.89 Tm (CTIA-2026-39) Tj ET
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 646.89 Tm (Scenario) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 646.89 Tm (final_exam) Tj ET
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 630.89 Tm (Started) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 630.89 Tm (2026-12-15 18:05) Tj ET
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 614.89 Tm (Finished) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 614.89 Tm (2026-12-15 21:40) Tj ET
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 598.89 Tm (Hours worked) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 598.89 Tm (3.35) Tj ET
+BT /F2 9 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 582.89 Tm (Date submitted) Tj ET
+BT /F1 10.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 168 582.89 Tm (2026-12-15 13:53) Tj ET
+0.85 0.88 0.92 rg 0.85 0.88 0.92 RG
+0.7 w 56 574.89 m 539.28 574.89 l S
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 544.89 Tm (Part 1 - Timeline) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 539.89 m 539.28 539.89 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 519.39 Tm (Stage 1 - Apr 27 2026, 09:13...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 198.72 519.39 Tm (MFA push approved for jdelacruz from 198.51.100.37. Account belongs to a) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 198.72 506.89 Tm (contractor who left Apr 15, never disabled) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 492.39 Tm (Stage 2 - Apr 27 2026, 09:15...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 198.72 492.39 Tm (After 1 failed attempt \(09:14:22\), jdelacruz logs in through the VPN to) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 198.72 479.89 Tm (NWS-WS-122 from 10.12.60.4) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 465.39 Tm (Stage 3 - Apr 28 2026, 05:02...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 198.72 465.39 Tm (Kerberoasting: 14 RC4 \(0x17\) service tickets requested from WS-122) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 450.89 Tm (Stage 4 - Apr 28 2026, 10:11...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 198.72 450.89 Tm (rundll32 runs krbscan.dll from Temp on WS-122) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 436.39 Tm (Stage 5 - May 12 2026, 09:31...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.9 436.39 Tm (svc-backup \(cracked password\) logs into NWS-FS-01 from WS-122 instead) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.9 423.89 Tm (of 10.12.0.50) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 409.39 Tm (Stage 6 - May 12 ? May 30 2...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.08 409.39 Tm (Collection: 7z zips the Engineering share into stage01Ц04.7z, weekly) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 394.89 Tm (Stage 7 - May 12 10:00 ? Ma...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.62 394.89 Tm (273 TXT queries from FS-01 to *.telemetry.edge-cdn.example, random) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.62 382.39 Tm (names, 0 answers \(DNS tunnel\)) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 367.89 Tm (Stage 8 - Jun 9 2026, 10:31 ?...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.44 367.89 Tm (svc-backup interactive login on WS-204, then scheduled task) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.44 355.39 Tm ("MicrosoftSyncOne-CompatTask" on FS-01, during the pentest week) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 340.89 Tm (Stage 9 - Aug 5 2026, 12:20 ?...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.07 340.89 Tm (From 45.77.113.90: gdelacruz consents to "Avexa Sync", eng-archive) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.07 328.39 Tm (mailbox forward rule to avexa-sync.io, 215 MB download) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 313.89 Tm (Stage 10 - Aug 23 2026, 14:4...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.89 313.89 Tm (Exfil: rclone sends 11,159,224,960 bytes to 198.51.100.51; 3.9 GB cloud) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.89 301.39 Tm (download; 15:06 the zips are deleted) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 281.39 Tm (Candidate comment on the timeline) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 263.39 Tm (Times are Manila \(UTC+8\) as shown in Kibana. We cannot see how gdelacruz's credentials were obtained.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 250.39 Tm (We cannot see what the scheduled task ran, or whether the DNS names contained the stolen data.) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 223.39 Tm (Part 2 - Evidence) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 218.39 m 539.28 218.39 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 197.89 Tm (Finding 1 - Entry with leave...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 196.51 197.89 Tm (query: \(auth\) user.name: "jdelacruz" | result: 25 | proved: Contractor left Apr) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 196.51 185.39 Tm (15, but the account was used from Apr 27, starting from outside IP) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 196.51 172.89 Tm (198.51.100.37) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 158.39 Tm (Finding 2 - MFA approved for...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.74 158.39 Tm (query: \(cloud\) source.ip: "198.51.100.37" | result: 3 | proved: MFA push) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.74 145.89 Tm (approved at 09:13:41, then 2 logins. MFA did not stop it) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 131.39 Tm (Finding 3 - Kerberoasting  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 180.16 131.39 Tm (query: \(auth\) event.code: 4769 and winlog.event_data.TicketEncryptionType:) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 180.16 118.89 Tm ("0x17" | result: 18 \(of 299; 281 are AES\) | proved: 14 RC4 tickets by jdelacruz in) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 180.16 106.39 Tm (7 minutes. Used to crack service-account passwords) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 91.89 Tm (Finding 4 - Stolen service a...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 196.52 91.89 Tm (query: \(auth\) user.name: "svc-backup" and not source.ip: "10.12.0.50" and) Tj ET
+0.85 0.88 0.92 rg 0.85 0.88 0.92 RG
+0.5 w 56 60 m 539.28 60 l S
+BT /F1 8 Tf 0.42 0.46 0.52 rg 1 0 0 1 201.83 44 Tm (CTIA Final Exam  -  Raymond Fajiculay  -  page 1 of 5) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7855 >>
+stream
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 196.52 773.39 Tm (not source.ip: "10.12.0.70" | result: 23 | proved: svc-backup used from) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 196.52 760.89 Tm (WS-122, WS-204 and FS-01. It should only run from 10.12.0.50) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 746.39 Tm (Finding 5 - Collection and...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 189.42 746.39 Tm (query: \(auth\) process.command_line: * | result: 34 \(13 suspicious\) | proved: 7z) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 189.42 733.89 Tm (zipped the Engineering share 4 times; rclone sent it out; the zips were deleted) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 719.39 Tm (Finding 6 - Persistence  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 168.74 719.39 Tm (query: \(auth\) event.code: 4698 | result: 1 | proved: Only scheduled task in 6) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 168.74 706.89 Tm (months, fake Microsoft name, created by stolen svc-backup on FS-01) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 692.39 Tm (Finding 7 - Exfiltration volume  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.94 692.39 Tm (query: \(network\) destination.ip: "198.51.100.51" + Sum of network.bytes |) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.94 679.89 Tm (result: 14 flows, 11,159,224,960 bytes | proved: ~11.2 GB left FS-01 on Aug) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.94 667.39 Tm (23, in the same minutes rclone ran) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 652.89 Tm (Finding 8 - Cloud compromise  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.48 652.89 Tm (query: \(cloud\) source.ip: "45.77.113.90" | result: 10 | proved: gdelacruz) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.48 640.39 Tm (consented to Avexa Sync, a forward rule was set on eng-archive, 3.9 GB) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.48 627.89 Tm (downloaded) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 603.89 Tm (Part 3 - Look-alikes) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 598.89 m 539.28 598.89 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 578.39 Tm (Look-alike 1: The 412 failed...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.07 578.39 Tm (critical severity, from an internal jump box, the loudest thing on the Alerts) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.07 565.89 Tm (page | verdict: No | deciding evidence: Matches CHG-2026-0610 pentest:) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.07 553.39 Tm (jump box 10.12.0.70, account abautista, Jun 9Ц13 | query: \(auth\) source.ip:) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.07 540.89 Tm ("10.12.0.70" and event.code: 4625 = 412; ... and event.code: 4662 = 12) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 526.39 Tm (Look-alike 2: A service acc...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.91 526.39 Tm (the same shape as a real finding later on | verdict: No | deciding evidence:) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.91 513.89 Tm (Brief says svc-sqlsvc is "interactive by design" on the SQL host | query: \(auth\)) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.91 501.39 Tm (event.code: 4624 and logon.type: "2" and user.name: "svc-sqlsvc" = 2) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 486.89 Tm (Look-alike 3: A backup acco...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.42 486.89 Tm (the wrong-looking hour, from the right-looking source | verdict: No | deciding) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.42 474.39 Tm (evidence: CHG-2026-0512 moved the backup to 02:00Ц04:00 UTC; all from) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.42 461.89 Tm (backup server 10.12.0.50 | query: \(auth\) user.name: "svc-backup", picker) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.42 449.39 Tm (May 11 09:00Ц13:00 \(screen\) = 8, all 10.12.0.50) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 434.89 Tm (Look-alike 4: The 18.4 GB file...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.78 434.89 Tm (the largest internal transfer in the window | verdict: No | deciding evidence:) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.78 422.39 Tm (CHG-2026-0731 archive migration; internal FS-01 ? FS-02 only, inside the) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.78 409.89 Tm (window | query: \(network\) destination.ip: "10.12.0.21" and network.bytes >) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.78 397.39 Tm (1000000000 = 12) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 382.89 Tm (Look-alike 5: A staff member...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.59 382.89 Tm (HR closed this one already | verdict: No | deciding evidence: HR-2026-0912) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.59 370.39 Tm (closed as a policy matter; dfoley never appears with attacker IPs, accounts) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.59 357.89 Tm (or hosts. These logs don't record USB copies | query: user.name: "dfoley" =) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.59 345.39 Tm (0 in all 4 data views) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 330.89 Tm (Look-alike 6: One contractor...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.5 330.89 Tm (an engagement that is still live | verdict: No | deciding evidence: 192.0.2.x is) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.5 318.39 Tm (the contractor laptop range; the attempts are failures on NWS-WEB-01 and) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.5 305.89 Tm (never connect to any attacker IP or account | query: \(auth\) source.ip:) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 202.5 293.39 Tm ("192.0.2.0/24") Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 269.39 Tm (Part 4 - Attributed accounts) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 264.39 m 539.28 264.39 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 243.89 Tm (Account 1  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 243.89 Tm (jdelacruz | Contractor left Apr 15, account never disabled; used from outside IP 198.51.100.37 |) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 231.39 Tm (Apr 27 09:13Ц09:15 MFA + VPN login to WS-122; Apr 28 05:02Ц05:09 Kerberoasting \(14 RC4) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 218.89 Tm (tickets\); 10:11 krbscan.dll) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 204.39 Tm (Account 2  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 204.39 Tm (svc-backup | Should run only from 10.12.0.50; used from WS-122, WS-204 and FS-01 \(23) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 191.89 Tm (events\) | May 12Ц30 7z zips of Engineering; Jun 9 10:31 interactive on WS-204 + scheduled task) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 179.39 Tm (on FS-01; Aug 23 14:41 rclone exfil, 15:06 deleted zips) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 164.89 Tm (Account 3  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 164.89 Tm (gdelacruz | Cloud login from outside IP 45.77.113.90, a different person from jdelacruz | Aug 5) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 152.39 Tm (12:20 MFA + login; 12:24 consented to "Avexa Sync" with too many permissions) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 137.89 Tm (Account 4  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 137.89 Tm (eng-archive \(shared mailbox\) | Logged in from 45.77.113.90 right after gdelacruz | Aug 5 12:29) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 125.39 Tm (forward rule to archive+intake@avexa-sync.io; 14:44 215 MB download; Aug 23 14:58 3.9 GB) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 108.82 112.89 Tm (download) Tj ET
+0.85 0.88 0.92 rg 0.85 0.88 0.92 RG
+0.5 w 56 60 m 539.28 60 l S
+BT /F1 8 Tf 0.42 0.46 0.52 rg 1 0 0 1 201.83 44 Tm (CTIA Final Exam  -  Raymond Fajiculay  -  page 2 of 5) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 6774 >>
+stream
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 763.89 Tm (Part 4 - Attributed hosts and addresses) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 758.89 m 539.28 758.89 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 738.39 Tm (Host 1  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 738.39 Tm (198.51.100.37 | Outside IP; first contact with the leaver account | Apr 27 09:13Ц09:15 MFA, failed) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 725.89 Tm (then successful VPN login) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 711.39 Tm (Host 2  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 711.39 Tm (NWS-WS-122 \(10.12.10.122\) | Where jdelacruz landed; source of svc-backup misuse | Apr 27Ц28) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 698.89 Tm (Kerberoasting + krbscan.dll; May 12Ц30 svc-backup to FS-01) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 684.39 Tm (Host 3  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 684.39 Tm (NWS-FS-01 \(10.12.0.20\) | Holds the Engineering share; all collection and exfil ran here | May 12Ц30) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 671.89 Tm (7z zips + DNS tunnel \(273 queries\); Jun 9 scheduled task; Aug 23 rclone + delete) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 657.39 Tm (Host 4  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 657.39 Tm (NWS-WS-204 \(10.12.10.204\) svc-backup logged in | svc-backup logged in interactively here; not in) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 644.89 Tm (the pentest ticket | Jun 9 10:31Ц11:14 login, then SMB to FS-01 and task creation) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 630.39 Tm (Host 5  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 630.39 Tm (198.51.100.51 | Outside IP receiving data from FS-01 | Aug 23 14:41Ц14:54, 14 HTTPS flows,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 617.89 Tm (11,159,224,960 bytes) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 603.39 Tm (Host 6  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 603.39 Tm (45.77.113.90 | Outside IP used for the cloud attack | Aug 5 12:20Ц14:44 and Aug 23 14:58, 10 cloud) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 91.4 590.89 Tm (events) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 566.89 Tm (Part 5 - Impact) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 561.89 m 539.28 561.89 l S
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 535.89 Tm (Part 5 - Data exfiltrated) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 517.89 Tm (About 11.2 GB \(11,159,224,960 bytes\) went from NWS-FS-01 to 198.51.100.51 on Aug 23, 14:41Ц14:54.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 504.89 Tm (Query: destination.ip: "198.51.100.51", sum of network.bytes. Also 3.9 GB + 215 MB were downloaded from) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 491.89 Tm (the cloud through "Avexa Sync", and CAD emails were forwarded outside.) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 468.89 Tm (Part 5 - Cloud tenant impact) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 450.89 Tm (gdelacruz and the shared mailbox eng-archive, used from 45.77.113.90. Both approved the app "Avexa) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 437.89 Tm (Sync", which got mail, file and directory access it shouldn't have. A forward rule sends CAD emails to) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 424.89 Tm (avexa-sync.io.) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 401.89 Tm (Part 5 - Systems affected) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 383.89 Tm (NWS-FS-01, NWS-WS-122, NWS-WS-204. Accounts jdelacruz, svc-backup, gdelacruz, eng-archive.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 370.89 Tm (svc-backup can copy all domain password hashes, so the whole domain was at risk next.) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 347.89 Tm (Part 5 - Limits of this evidence) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 329.89 Tm (Who approved the MFA pushes, how gdelacruz's password was stolen, what was inside the zips or the DNS) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 316.89 Tm (lookups, what the scheduled task does, and whether the forward rule or the app kept working after Aug 23.) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 289.89 Tm (Part 6 - Verdicts) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 284.89 m 539.28 284.89 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 264.39 Tm (Statement 1: The first unaut...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 199.22 264.39 Tm (answer: TRUE | note: First login came from 198.51.100.37, outside the) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 199.22 251.89 Tm (company ranges) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 237.39 Tm (Statement 2: The account u...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.59 237.39 Tm (answer: TRUE | note: jdelacruz has no events from Mar 28 to Apr 27; the first) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.59 224.89 Tm (is Apr 27) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 210.39 Tm (Statement 3: The intruder ca...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.95 210.39 Tm (answer: FALSE | note: Only 1 failed logon \(4625\) before the success) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 195.89 Tm (Statement 4: The intranet ac...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.86 195.89 Tm (answer: TRUE | note: The June activity from 10.12.0.70 matches the) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.86 183.39 Tm (approved pentest CHG-2026-0610) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 168.89 Tm (Statement 5: The intrusion...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 193.23 168.89 Tm (answer: FALSE | note: ~11.2 GB left on Aug 23; nothing stopped it) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 154.39 Tm (Statement 6: The backup ser...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.05 154.39 Tm (answer: FALSE | note: svc-backup was interactive on WS-204, a) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.05 141.89 Tm (workstation, not a server) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 127.39 Tm (Statement 7: The collection o...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.76 127.39 Tm (answer: TRUE | note: 7z collection started May 12; the interactive logon) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.76 114.89 Tm (was Jun 9) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 100.39 Tm (Statement 8: Every service...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.36 100.39 Tm (answer: FALSE | note: 18 of 299 service tickets used RC4 \(0x17\)) Tj ET
+0.85 0.88 0.92 rg 0.85 0.88 0.92 RG
+0.5 w 56 60 m 539.28 60 l S
+BT /F1 8 Tf 0.42 0.46 0.52 rg 1 0 0 1 201.83 44 Tm (CTIA Final Exam  -  Raymond Fajiculay  -  page 3 of 5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 6291 >>
+stream
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 773.39 Tm (Statement 9: The DNS traffic...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.94 773.39 Tm (answer: NOT DETERMINABLE | note: We only see the DNS names, not) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.94 760.89 Tm (what's inside them, so we can't prove they carried the stolen data) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 746.39 Tm (Statement 10: The identity of...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.58 746.39 Tm (answer: NOT DETERMINABLE | note: The MFA log only shows "push,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 203.58 733.89 Tm (success, iphone", not who tapped it) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 719.39 Tm (Statement 11: A shared mail...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.87 719.39 Tm (answer: TRUE | note: eng-archive \(shared mailbox\) forwards CAD emails to) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 200.87 706.89 Tm (avexa-sync.io) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 692.39 Tm (Statement 12: The intruder's...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.56 692.39 Tm (answer: NOT DETERMINABLE | note: No attacker IP is seen after Aug 23) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.56 679.89 Tm (14:58, but there are no mail-flow logs to show whether the forward rule or) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 201.56 667.39 Tm (the app kept being used) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 643.39 Tm (Part 7 - Response plan) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 638.39 m 539.28 638.39 l S
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 612.39 Tm (Part 7 - Containment) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 594.39 Tm (Disable jdelacruz, gdelacruz and eng-archive and revoke their sessions. Remove the Avexa Sync app and) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 581.39 Tm (the forward rule. Reset svc-backup and review its activity since May 12. Isolate FS-01, WS-122 and WS-204.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 568.39 Tm (Block 198.51.100.37, 198.51.100.51 and 45.77.113.90.) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 545.39 Tm (Part 7 - Eradication) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 527.39 Tm (Delete the scheduled task, krbscan.dll, rclone and the .sys folder. Reset all Kerberoasted service accounts) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 514.39 Tm (and krbtgt \(twice\). Find how gdelacruz was compromised. Properly disable abautista.) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 491.39 Tm (Part 7 - Recovery) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 473.39 Tm (Rebuild WS-122 and WS-204, restore FS-01 from a clean backup, and monitor for 30 days.) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 450.39 Tm (Part 7 - Controls that failed) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 432.39 Tm (Leaver accounts not disabled, MFA push without a check, RC4 allowed, users can approve risky apps,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 419.39 Tm (external forwarding allowed, no limit on server uploads to the internet.) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 392.39 Tm (Part 8 - Detective coverage) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 387.39 m 539.28 387.39 l S
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 366.89 Tm (Rule 1: Repeated failed lo...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 188.89 366.89 Tm (caught it? Yes, by luck | why: Hardcoded to 198.51.100.37, so only 1 alert. Any) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 188.89 354.39 Tm (other IP would be missed | change: Alert on any login by a leaver or disabled) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 188.89 341.89 Tm (account) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 327.39 Tm (Rule 2: Directory replicatio...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.34 327.39 Tm (caught it? No | why: Hardcoded to 10.12.0.70, so it only fired on the pentest) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.34 314.89 Tm (\(12\) | change: Alert on replication from any host except the DCs and) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 194.34 302.39 Tm (10.12.0.50) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 287.89 Tm (Rule 3: Office app spawned...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.6 287.89 Tm (caught it? No | why: 24 alerts, all normal users. The attacker used rundll32,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.6 275.39 Tm (7z and rclone | change: Alert on 7z or rclone running on servers) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 260.89 Tm (Rule 4: Service account aut...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.61 260.89 Tm (caught it? Partly | why: Caught svc-backup on WS-204, but hidden among 22) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.61 248.39 Tm (normal svc-scan/svc-sqlsvc alerts | change: Exclude svc-sqlsvc on SQL and) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 197.61 235.89 Tm (svc-scan on its own host) Tj ET
+BT /F2 9.8 Tf 0.42 0.46 0.52 rg 1 0 0 1 56 221.39 Tm (Rule 5: High volume of TXT q...  ) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.75 221.39 Tm (caught it? Buried | why: 611 alerts = every TXT lookup; the 273 tunnel) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.75 208.89 Tm (queries are hidden in them | change: Alert only on long names with 0) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 205.75 196.39 Tm (answers to one domain) Tj ET
+BT /F2 11 Tf 0.04 0.39 0.81 rg 1 0 0 1 56 176.39 Tm (Part 8 - A new detection) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 158.39 Tm (event.code: 4769 and winlog.event_data.TicketEncryptionType: "0x17") Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 145.39 Tm (Runs on: auth-* \(all domain controllers\)) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 132.39 Tm (Would fire: Apr 28, 05:02, the Kerberoasting, the day after entry and before any data was taken.) Tj ET
+BT /F2 12.5 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 105.39 Tm (Part 9 - Narrative) Tj ET
+0.04 0.39 0.81 rg 0.04 0.39 0.81 RG
+1.1 w 56 100.39 m 539.28 100.39 l S
+0.85 0.88 0.92 rg 0.85 0.88 0.92 RG
+0.5 w 56 60 m 539.28 60 l S
+BT /F1 8 Tf 0.42 0.46 0.52 rg 1 0 0 1 201.83 44 Tm (CTIA Final Exam  -  Raymond Fajiculay  -  page 4 of 5) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 6921 >>
+stream
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 772.89 Tm (Verdict: Northwind was breached. An attacker used a former contractor's account that was never disabled,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 759.89 Tm (stole a service account password, and took about 11.2 GB of Engineering files on 23 August 2026. I am) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 746.89 Tm (highly confident in the main story, but less sure about some details listed at the end.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 733.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 720.89 Tm (All times are as shown in Kibana \(Manila time, UTC+8\).) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 707.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 694.89 Tm (How they got in. The contractor jdelacruz left on 15 April, but his account was never disabled. On 27 April at) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 681.89 Tm (09:13 someone approved an MFA push for this account from the outside address 198.51.100.37. At 09:14) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 668.89 Tm (there was one failed VPN login, and at 09:15 a successful login to his old workstation NWS-WS-122. Only) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 655.89 Tm (one failure before success means the attacker already had the password. The account had not been used) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 642.89 Tm (since the logs began.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 629.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 616.89 Tm (Stealing passwords. On 28 April between 05:02 and 05:09, the account asked for 14 Kerberos service tickets) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 603.89 Tm (using weak RC4 encryption \(0x17\), one every 30 seconds. Out of 299 service tickets in six months, only 18) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 590.89 Tm (used RC4. This is Kerberoasting: the tickets can be cracked offline to get service account passwords. At) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 577.89 Tm (10:11 a file called krbscan.dll was run from the Temp folder.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 564.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 551.89 Tm (Using the backup account. From 12 May, the backup account svc-backup logged in to the file server) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 538.89 Tm (NWS-FS-01 from WS-122. The brief says it should only come from 10.12.0.50, so its password was likely) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 525.89 Tm (cracked. I found 23 events of svc-backup from the wrong place.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 512.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 499.89 Tm (Collecting the data. On 12, 19, 26 and 30 May, svc-backup ran 7z on the file server to zip the Engineering) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 486.89 Tm (share into four files hidden in C:\\Windows\\Temp.sys. From the same morning, the file server made 273 DNS) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 473.89 Tm (TXT lookups to telemetry.edge-cdn.example, every five minutes, with long random names and no answers.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 460.89 Tm (This looks like a DNS tunnel, but I cannot prove what was inside it.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 447.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 434.89 Tm (Staying in. On 9 June, during the approved pentest week, svc-backup logged in at the keyboard of) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 421.89 Tm (workstation NWS-WS-204 at 10:31. At 11:04 it created a scheduled task called) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 408.89 Tm ("MicrosoftSyncOne-CompatTask" on the file server, the only one in six months. This was not the pentest,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 395.89 Tm (which used abautista from 10.12.0.70.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 382.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 369.89 Tm (The cloud. On 5 August, from 45.77.113.90, the user gdelacruz \(a different person from jdelacruz\) approved) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 356.89 Tm (an MFA push and gave an app called "Avexa Sync" access to mail, files and the directory. The attacker then) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 343.89 Tm (used the shared mailbox eng-archive to forward CAD emails to avexa-sync.io.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 330.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 317.89 Tm (Taking the data. On 23 August at 14:41, svc-backup ran rclone on the file server. Between 14:41 and 14:54 it) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 304.89 Tm (sent 11,159,224,960 bytes to 198.51.100.51, which matches the rclone command. At 14:58 a 3.9 GB) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 291.89 Tm (Engineering archive was also downloaded through Avexa Sync. At 15:06 the zip files were deleted to hide) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 278.89 Tm (the evidence.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 265.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 252.89 Tm (Not part of it. The 412 failed logons in June were the approved pentest. svc-sqlsvc is allowed to log in on the) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 239.89 Tm (SQL server. The 11 May backup was the approved upgrade window. The 31 July copy was the approved) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 226.89 Tm (internal archive move. dfoley does not appear in these logs.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 213.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 200.89 Tm (What I cannot say. I can't tell who approved the MFA pushes, how gdelacruz's password was stolen, what) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 187.89 Tm (the scheduled task does, what the DNS lookups carried, or whether the forward rule kept working after 23) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 174.89 Tm (August.) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 161.89 Tm () Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 148.89 Tm (What went wrong. A leaver account stayed active, MFA was approved without a check, RC4 was allowed,) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 135.89 Tm (users could approve risky apps, mail could be forwarded outside, and the file server could upload gigabytes) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 122.89 Tm (freely. The alert rules were tied to single IPs or too noisy, so the attack went unnoticed for almost four) Tj ET
+BT /F1 9.8 Tf 0.11 0.13 0.16 rg 1 0 0 1 56 109.89 Tm (months.) Tj ET
+0.85 0.88 0.92 rg 0.85 0.88 0.92 RG
+0.5 w 56 60 m 539.28 60 l S
+BT /F1 8 Tf 0.42 0.46 0.52 rg 1 0 0 1 201.83 44 Tm (CTIA Final Exam  -  Raymond Fajiculay  -  page 5 of 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000007346 00000 n 
+0000007488 00000 n 
+0000015395 00000 n 
+0000015537 00000 n 
+0000022363 00000 n 
+0000022506 00000 n 
+0000028850 00000 n 
+0000028994 00000 n 
+0000035968 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+36112
+%%EOF
